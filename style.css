@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0dede;
+    min-height: 100vh;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 28px;
+}
+
+p {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+}
+
+.draw-container {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+#drawArea {
+    width: 100%;
+    height: 450px;
+    background-color: white;
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+    display: block;
+    cursor: crosshair;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+button {
+    padding: 10px 22px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button:disabled {
+    background-color: #95a5a6;
+    cursor: not-allowed;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+#colorPicker {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #bdc3c7;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#widthSlider {
+    width: 100px;
+    cursor: pointer;
+}
+
+.info {
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+#status {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    min-height: 24px;
+}
+
+#count {
+    font-weight: bold;
+    color: #e74c3c;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    #drawArea {
+        height: 350px;
+    }
+    
+    .controls {
+        gap: 10px;
+    }
+    
+    button {
+        padding: 8px 16px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 12px;
+    }
+    
+    #drawArea {
+        height: 300px;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    button {
+        width: 100%;
+    }
+    
+    .option {
+        justify-content: space-between;
+    }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SVG Drawing Pad</h1>
+        <p>Click and drag to draw. Release to stop.</p>
+        
+        <div class="draw-container">
+            <svg id="drawArea"></svg>
+        </div>
+        
+        <div class="controls">
+            <button id="clearBtn">Clear All</button>
+            <button id="undoBtn">Undo Line</button>
+            <div class="option">
+                <label>Color:</label>
+                <input type="color" id="colorPicker" value="#000000">
+            </div>
+            <div class="option">
+                <label>Width:</label>
+                <input type="range" id="widthSlider" min="1" max="10" value="3">
+            </div>
+        </div>
+        
+        <div class="info">
+            <p id="status">Click inside box to start drawing</p>
+            <p>Total Lines: <span id="count">0</span></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
